@@ -28,7 +28,7 @@ class Jurnal_model extends CI_Model
 		if (!empty($thn_aktif)) {
 			$where_thn = ' and tahun = "' . $thn_aktif . '"';
 		}
-		$query = "SELECT * from javh where nomor like '$kode_cabang%' " . $where_bln . " " . $where_thn 	. " order by nomor desc";
+		$query = "SELECT * from javh where nomor like '$kode_cabang%' " . $where_bln . " " . $where_thn . " order by nomor desc";
 		$query = $this->db->query($query);
 		if ($query->num_rows() > 0) {
 			return $query->result();
