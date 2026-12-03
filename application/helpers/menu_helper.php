@@ -69,6 +69,7 @@
 	
 	function Terbilang($x)
 	{
+	  $x = (int) $x; // PHP 8.1+: float used as array index / % operand is deprecated; the int cast gives the same truncation
 	  $abil = array("", "Satu", "Dua", "Tiga", "Empat", "Lima", "Enam", "Tujuh", "Delapan", "Sembilan", "Sepuluh", "Sebelas");
 	  if ($x < 12)
 		return " " . $abil[$x];
@@ -92,6 +93,7 @@
 	
 	function Terbilang_kapital($x)
 	{
+	  $x = (int) $x; // see Terbilang()
 	  $abil = array("", "SATU", "DUA", "TIGA", "EMPAT", "LIMA", "ENAM", "TUJUH", "DELAPAN", "SEMBILAN", "SEPULUH", "SEBELAS");
 	  if ($x < 12)
 		return " " . $abil[$x];
@@ -114,6 +116,7 @@
 	}
 	
 	function Terbilang_inggris($n) {
+  $n = (int) $n; // see Terbilang()
   if ($n < 0) return 'minus ' . terbilang(-$n);
   else if ($n < 10) {
     switch ($n) {
@@ -173,7 +176,7 @@
   return $hasil;
 }
 	function nm_bulan($bln){
-		$bulan = array('','Januari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember');
+		$bulan = array('','Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember');
 		$nm_bulan = $bulan[$bln];
 		return $nm_bulan;
 	}
