@@ -1,6 +1,5 @@
 <link rel="stylesheet" href="<?= base_url("assets/pdf/style.css"); ?>">
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
 if ($data_jurnal) {
 	foreach ($data_jurnal as $r_tgl) {
 		$tgl_jur = date('d/m/Y', strtotime($r_tgl->tanggal));

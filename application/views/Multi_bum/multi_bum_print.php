@@ -19,7 +19,6 @@
     }
 </style>
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
 $urutan = 0;
 $no_bum = explode(",", $nomor_bum);
 

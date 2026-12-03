@@ -1,5 +1,4 @@
 <?php $this->load->view('header');
-error_reporting(E_ALL & ~E_NOTICE);
 ?>
 <link rel="stylesheet" type="text/css" href="<?= base_url(); ?>dist/jquery.timepicker.css">
 <section class="content-header">

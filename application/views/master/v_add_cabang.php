@@ -1,5 +1,4 @@
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
 ?>
 <div class="example-modal">
 	<div class="modal" id='myModal' style="display:show;">

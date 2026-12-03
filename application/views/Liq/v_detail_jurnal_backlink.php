@@ -1,6 +1,5 @@
 <link rel="stylesheet" href="<?= base_url("assets/pdf/style.css"); ?>">
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
 ?>
 <div class="modal fade" id="Mymodal6">
 	<div class="modal-dialog modal-dialog-scrollable" style="width:80%; height:1000px">

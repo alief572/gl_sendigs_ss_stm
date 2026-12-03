@@ -1,5 +1,4 @@
 <?php $this->load->view('header');
-error_reporting(E_ALL & ~E_NOTICE);
 ?>
 <style>
 	.myDiv {

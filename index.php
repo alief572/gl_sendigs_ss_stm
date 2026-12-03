@@ -140,7 +140,7 @@ switch (ENVIRONMENT)
 	case 'development':
 
 		// CodeIgniter 3.1.13 triggers many deprecation notices on PHP 8.2+
-		error_reporting(E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED);
+		error_reporting(E_ALL & ~E_NOTICE & ~E_DEPRECATED & ~E_USER_DEPRECATED);
 
 		ini_set('display_errors', 1);
 

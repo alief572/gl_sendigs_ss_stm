@@ -1,5 +1,4 @@
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
 
 $singkat_cbg = $this->session->userdata('singkat_cbg');
 $kode_cabang = $this->session->userdata('kode_cabang');

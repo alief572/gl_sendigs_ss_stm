@@ -19,7 +19,6 @@
     }
 </style>
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
 $urutan = 0;
 $no_jv = explode(",", $nomor_jv);
 

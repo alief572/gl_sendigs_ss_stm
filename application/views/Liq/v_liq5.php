@@ -1,6 +1,5 @@
 <link rel="stylesheet" href="<?= base_url("assets/pdf/style.css"); ?>">
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
 ?>
 
 <div id="space"></div>

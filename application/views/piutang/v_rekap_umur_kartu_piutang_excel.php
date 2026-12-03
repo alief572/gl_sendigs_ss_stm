@@ -4,7 +4,6 @@
 	}
 </style>
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
 header("Content-type: application/octet-stream");
 header("Content-Disposition: attachment; filename=Rekap_umur_kartu_piutang.xls"); //ganti nama sesuai keperluan
 header("Pragma: no-cache");
